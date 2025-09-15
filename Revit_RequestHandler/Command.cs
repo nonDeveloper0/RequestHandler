@@ -30,7 +30,7 @@ namespace Revit_RequestHandler
 
             // Modify document within a transaction
             MainWindow_2 mainWindow = new MainWindow_2(exEvent, handler);
-            mainWindow.Show();  // ¸ðµ¨¸®½º
+            mainWindow.Show();  // ¸ðµ¨¸®½º Ã¢
 
             return Result.Succeeded;
         }
