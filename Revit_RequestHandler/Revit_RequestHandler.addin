@@ -1,0 +1,20 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<RevitAddIns>
+  <AddIn Type="Command">
+    <Text>Command Revit_RequestHandler</Text>
+    <Description>Some description for Revit_RequestHandler</Description>
+    <Assembly>Revit_RequestHandler.dll</Assembly>
+    <FullClassName>Revit_RequestHandler.Command</FullClassName>
+    <ClientId>e5d4e860-4f2c-4f4f-8a7d-246a0da2855d</ClientId>
+    <VendorId>com.typepad.thebuildingcoder</VendorId>
+    <VendorDescription>The Building Coder, http://thebuildingcoder.typepad.com</VendorDescription>
+  </AddIn>
+  <AddIn Type="Application">
+    <Name>Application Revit_RequestHandler</Name>
+    <Assembly>Revit_RequestHandler.dll</Assembly>
+    <FullClassName>Revit_RequestHandler.App</FullClassName>
+    <ClientId>86a0dec0-0424-4e29-89b7-2f96ee2494aa</ClientId>
+    <VendorId>com.typepad.thebuildingcoder</VendorId>
+    <VendorDescription>The Building Coder, http://thebuildingcoder.typepad.com</VendorDescription>
+  </AddIn>
+</RevitAddIns>
