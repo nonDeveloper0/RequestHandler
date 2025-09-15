@@ -11,7 +11,8 @@ namespace Revit_RequestHandler
     {
         None = 0,
         SayHello = 1,
-        SayGoodbye = 2
+        SayGoodbye = 2,
+        SayWhy = 3
     }
     public class Request
     {
