@@ -11,12 +11,11 @@ namespace Revit_RequestHandler
     // 실제 작업을 수행하는 핸들러 역할
     public class RequestHandler : IExternalEventHandler
     {
-        // MainWindow와 RequestHandler가 같은 Request 인스턴스를 공유해야하는데 지금 다른 Request 사용
         // Fields
         private Request m_request = new Request();
 
         // Properties
-        public Request Request  // 프로퍼티 (읽기 전용)-
+        public Request Request  // 프로퍼티 (읽기 전용)
         {
             get { return m_request; }
         }
@@ -26,7 +25,7 @@ namespace Revit_RequestHandler
         {
             return "Request Handler";
         }
-
+        // test
         // 
         public void Execute(UIApplication uiapp)
         {

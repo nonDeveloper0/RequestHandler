@@ -24,7 +24,7 @@ namespace Revit_RequestHandler
         public RequestId Take()
         {
             // Interlocked.Exchange : 스레드 안전하게 값을 교환
-            // m_request 값을 RequestId.None으로 설정하고 이전 값을 반환
+            // m_request 값을 RequestId.None으로 초기화 하고 이전값을 반환
             return (RequestId)Interlocked.Exchange(ref m_request, (int)RequestId.None);
         }
         // 요청(enum)을 등록
